@@ -1646,5 +1646,61 @@
   "classification": "rule change",
   "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
   "affected_cases": []
+ },
+ {
+  "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+  "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
+  "jurisdiction": "NE",
+  "old_id": "ne-88f65eb8-2026-11-25",
+  "new_id": "ne-88f65eb8-2026-12-01",
+  "old_as_of": "2026-11-25",
+  "new_as_of": "2026-12-01",
+  "added": [
+   "What you need to know Page Content H.R.",
+   "1 (the \"One Big Beautiful Bill Act\") was passed into federal law on July 4, 2025, and made many changes to the Medicaid program.",
+   "Starting May 1, 2026, members and applicants eligible under Medicaid expansion will have to meet work requirements to keep or get Medicaid coverage.",
+   "Some people enrolled in Nebraska Medicaid through Medicaid expansion may not have to complete work requirement activities (see list of exemptions below).",
+   "Members with renewal dates in May or June 2026 will not have to show they've met work requirements until their renewal in 2027.",
+   "Members can check their renewal date by logging into iServe.",
+   "Sections on this page 1.",
+   "Understanding Work Requirements 2.",
+   "How do I know if I'm exempt?",
+   "How can I meet Work Requirements?",
+   "Reporting Changes to DHHS 5.",
+   "Work Requirements Resources 6.",
+   "Community Presentations (Videos) Attention: Temporary Hardship Exemptions in Effect for 14 Counties Medicaid members and new applicants who are eligible under Medicaid expansion are temporarily exempt from completing work requirements if they lived in the following counties during a qualifying month: Arthur, Buffalo, Dawson, Fillmore, Gage, Garden, Grant, Howard, Jefferson, Lincoln, Morrill, Nemaha, Thayer, Thurston.",
+   "Go to Temporary Hardships underHow do I Know if I'm Exempt?",
+   "on this webpage to learn how residents of these counties qualify for a temporary hardship exemption.",
+   "Understanding Work Requirements For an overview of the new Medicaid work requirements, please watch this video.Click herefor the Spanish video.",
+   "Video 1 Do I have to meet Work Requirements?",
+   "If you're an able-bodied adult who is applying for or who already has Medicaid coverage through Medicaid expansion (also known as Heritage Health Adult), you must meet work requirements unless you have an exemption.",
+   "People enrolled through Medicaid expansion are Medicaid members who: Are between age 19 and 64 Are not pregnant Do not have a disability Are not enrolled in Medicare Meet income limits (earn up to 138% of the federal poverty level or about $22,025 per year for one person or $45,540 for a family of four) Are U.S.",
+   "citizens or meet immigration rules Work requirements only apply to you if you are applying for or already have Medicaid coverage through Medicaid expansion.",
+   "Some people may qualify for work requirement exemptions, including temporary hardships.",
+   "Exemptions You may not need to complete work requirement activities if: You are under age 26 and aged out of foster care You are a member of a federally recognized Native American tribe, an Urban Indian, a California Indian, or if you receive services through the Indian Health Service (IHS) You are a parent or caretaker of a child age 13 or younger You are caring for a person with a disability You are a veteran with a total disability rating Watch this video for an explanation of work requirement exemptions.",
+   "Click herefor the Spanish video.",
+   "Video 2 You have a medical condition that prevents you from working.",
+   "This can mean: You are blind or have a disability You have a substance use disorder You have a disabling mental health condition You have a serious or complex medical condition You have a serious physical, intellectual, or developmental disability You are in a household that gets supplemental nutrition assistance program (SNAP) or Temporary Assistance for Needy Families (TANF) benefits and are compliant under certain conditions with work requirements You are in a qualified drug or alcohol treatment program You are in jail or recently released (within 90 days of a qualifying month) You are pregnant or are up to 12 months postpartum (and you had Medicaid when you were pregnant) Other mandatory exceptions may apply."
+  ],
+  "removed": [
+   "https://ad.ipredictive.com/d/track/rtis A 1x1 image, likely be a tacker probe"
+  ],
+  "stale_facts": [],
+  "summary": {
+   "headline": "Nebraska added detailed guidance on Medicaid work requirements effective May 1, 2026, including exemptions, reporting, and temporary hardships for 14 counties.",
+   "details": [
+    "Starting May 1, 2026, Medicaid expansion members and applicants must meet work requirements to maintain or obtain coverage.",
+    "Members with renewal dates in May or June 2026 are exempt from showing compliance until their 2027 renewal.",
+    "Temporary hardship exemptions now apply to residents of 14 specific counties based on high unemployment or emergency declarations, with automatic processing for existing members and defined eligibility windows for new applicants.",
+    "Work requirements can be met through 80 hours of qualifying activities per month, earning $580 monthly, or averaging $580 over six months from seasonal work.",
+    "Individuals can check their renewal date via iServe to determine when work requirement compliance is due."
+   ],
+   "who_is_affected": "Medicaid expansion members and applicants in Nebraska aged 19\u201364 who are not pregnant, disabled, enrolled in Medicare, and meet income limits (up to 138% FPL).",
+   "navigator_action": "Review open cases to verify if clients qualify for exemptions (especially temporary hardships in the 14 counties) or have renewal dates in May/June 2026, and advise them on compliance timelines and documentation needs.",
+   "substantive": true
+  },
+  "classification": "rule change",
+  "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
+  "affected_cases": []
  }
 ]

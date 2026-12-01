@@ -1665,5 +1665,20 @@
     "text_path": "sources/text/MT/mt-e06e50b3-2026-11-27.txt",
     "sha256": "9a53ed3dd8d0a0cb37cf33c2881bfb8b7e92eb41233709ae33d215e261293641",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ne-88f65eb8-2026-12-01",
+    "jurisdiction": "NE",
+    "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
+    "publisher": "",
+    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+    "wayback_url": null,
+    "as_of": "2026-12-01",
+    "retrieved_at": "2026-12-01T03:53:14+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/NE/ne-88f65eb8-2026-12-01.tavily.txt",
+    "text_path": "sources/text/NE/ne-88f65eb8-2026-12-01.txt",
+    "sha256": "879ad727e53c66a618587acd06b2a71438edef833c63364e65db3b5e7158d6fd",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]
