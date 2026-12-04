@@ -1,12 +1,13 @@
 {
- "last_checked": "2026-12-03T15:53+00:00",
+ "last_checked": "2026-12-04T21:29+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
    "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
    "jurisdiction": "NE",
-   "status": "unchanged",
-   "since": "2026-12-01"
+   "status": "changed",
+   "snapshot": "ne-88f65eb8-2026-12-04",
+   "headline": "Updated description of medical exemption video content"
   },
   {
    "url": "https://dhhs.ne.gov/Documents/MLTC-WR-Requirements-FAQ.pdf",
@@ -40,8 +41,9 @@
    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
    "jurisdiction": "IA",
-   "status": "unchanged",
-   "since": "2026-11-24"
+   "status": "cosmetic change",
+   "snapshot": "ia-8baf74ba-2026-12-04",
+   "headline": "Rephrased eligibility check prompt on community engagement requirements page"
   },
   {
    "url": "https://pathways.georgia.gov/about-pathways/faqs",
@@ -58,7 +60,7 @@
    "since": "2026-11-19"
   }
  ],
- "changes_today": 0,
- "total_live_changes": 26,
+ "changes_today": 1,
+ "total_live_changes": 27,
  "method": "Tavily Extract (advanced)"
 }

@@ -1702,5 +1702,43 @@
   "classification": "rule change",
   "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
   "affected_cases": []
+ },
+ {
+  "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+  "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
+  "jurisdiction": "NE",
+  "old_id": "ne-88f65eb8-2026-12-01",
+  "new_id": "ne-88f65eb8-2026-12-04",
+  "old_as_of": "2026-12-01",
+  "new_as_of": "2026-12-04",
+  "added": [
+   "Video 2 You are medically frail or have special medical needs."
+  ],
+  "removed": [
+   "Video 2 You have a medical condition that prevents you from working."
+  ],
+  "stale_facts": [
+   "NE.exemption.medically_frail.definition.v2"
+  ],
+  "summary": {
+   "headline": "Updated description of medical exemption video content",
+   "details": [
+    "The wording for Video 2 was revised from \"You have a medical condition that prevents you from working\" to \"You are medically frail or have special medical needs.\""
+   ],
+   "who_is_affected": "Medicaid applicants and beneficiaries seeking medical exemptions from work requirements",
+   "navigator_action": "Review updated exemption criteria language when assisting individuals with medical-based work requirement waivers; no change to eligibility standards implied by this wording update alone.",
+   "substantive": false
+  },
+  "classification": "reworded: cited quotes to update",
+  "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
+  "affected_cases": [
+   {
+    "case_id": "robert-nguyen",
+    "client_name": "Robert Nguyen",
+    "reasons": [
+     "uses rules that changed: NE.exemption.medically_frail.definition.v2"
+    ]
+   }
+  ]
  }
 ]

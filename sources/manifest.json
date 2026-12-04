@@ -1680,5 +1680,35 @@
     "text_path": "sources/text/NE/ne-88f65eb8-2026-12-01.txt",
     "sha256": "879ad727e53c66a618587acd06b2a71438edef833c63364e65db3b5e7158d6fd",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ne-88f65eb8-2026-12-04",
+    "jurisdiction": "NE",
+    "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
+    "publisher": "",
+    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+    "wayback_url": null,
+    "as_of": "2026-12-04",
+    "retrieved_at": "2026-12-04T21:29:27+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/NE/ne-88f65eb8-2026-12-04.tavily.txt",
+    "text_path": "sources/text/NE/ne-88f65eb8-2026-12-04.txt",
+    "sha256": "b08fd59746db52dd4b950b08fc05e0dce78fd8559da1707e2225703c820325d7",
+    "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ia-8baf74ba-2026-12-04",
+    "jurisdiction": "IA",
+    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
+    "publisher": "",
+    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
+    "wayback_url": null,
+    "as_of": "2026-12-04",
+    "retrieved_at": "2026-12-04T21:29:29+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/IA/ia-8baf74ba-2026-12-04.tavily.txt",
+    "text_path": "sources/text/IA/ia-8baf74ba-2026-12-04.txt",
+    "sha256": "40ae46cf7986697ca4cd778839951e88404bb3f27d8530b2f6bb7d4517fec232",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]
