@@ -1710,5 +1710,20 @@
     "text_path": "sources/text/IA/ia-8baf74ba-2026-12-04.txt",
     "sha256": "40ae46cf7986697ca4cd778839951e88404bb3f27d8530b2f6bb7d4517fec232",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "mt-5a5f1f40-2026-12-05",
+    "jurisdiction": "MT",
+    "title": "Montana DPHHS \u2014 Medicaid changes",
+    "publisher": "",
+    "url": "https://dphhs.mt.gov/medicaidchanges",
+    "wayback_url": null,
+    "as_of": "2026-12-05",
+    "retrieved_at": "2026-12-05T21:17:36+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/MT/mt-5a5f1f40-2026-12-05.tavily.txt",
+    "text_path": "sources/text/MT/mt-5a5f1f40-2026-12-05.txt",
+    "sha256": "46c032e68db62a6174059541ae6041f9ad111fc3103ac0487c63afd89ca0a8f0",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]
