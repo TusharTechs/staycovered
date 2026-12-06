@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-12-05T21:17+00:00",
+ "last_checked": "2026-12-06T21:18+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
@@ -20,8 +20,8 @@
    "title": "Montana DPHHS \u2014 Medicaid changes",
    "jurisdiction": "MT",
    "status": "changed",
-   "snapshot": "mt-5a5f1f40-2026-12-05",
-   "headline": "Added FAQ section clarifying retroactive coverage rules while removing duplicate content blocks"
+   "snapshot": "mt-5a5f1f40-2026-12-06",
+   "headline": "Minor formatting updates to Medicaid work requirement page; no rule changes detected"
   },
   {
    "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
@@ -34,22 +34,25 @@
    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
    "title": "Arkansas DHS \u2014 ARHOME community engagement requirement",
    "jurisdiction": "AR",
-   "status": "unchanged",
-   "since": "2026-11-18"
+   "status": "changed",
+   "snapshot": "ar-8f8aeebe-2026-12-06",
+   "headline": "Removed general encouragement language and added extensive unrelated content sections while retaining core contact info and office visit guidance"
   },
   {
    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
    "jurisdiction": "IA",
-   "status": "unchanged",
-   "since": "2026-12-04"
+   "status": "changed",
+   "snapshot": "ia-8baf74ba-2026-12-06",
+   "headline": "Iowa HHS removed the specific launch date for the online Community Engagement Portal and added a general statement about contacting individuals if proof is required."
   },
   {
    "url": "https://pathways.georgia.gov/about-pathways/faqs",
    "title": "Georgia Pathways \u2014 FAQs",
    "jurisdiction": "GA",
-   "status": "unchanged",
-   "since": "2026-10-10"
+   "status": "cosmetic change",
+   "snapshot": "ga-ed7dc307-2026-12-06",
+   "headline": "Removed introductory content and reformatted Q&A sections while preserving all policy details including income thresholds and activity requirements"
   },
   {
    "url": "https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement",
@@ -59,7 +62,7 @@
    "since": "2026-11-19"
   }
  ],
- "changes_today": 1,
- "total_live_changes": 28,
+ "changes_today": 3,
+ "total_live_changes": 31,
  "method": "Tavily Extract (advanced)"
 }
