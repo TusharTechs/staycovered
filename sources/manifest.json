@@ -1785,5 +1785,35 @@
     "text_path": "sources/text/GA/ga-ed7dc307-2026-12-06.txt",
     "sha256": "820bba1bdc0f32c0ea252bcb072af7d0a3ccf885aab054f6d4d503e4ea89625c",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "mt-5a5f1f40-2026-12-12",
+    "jurisdiction": "MT",
+    "title": "Montana DPHHS \u2014 Medicaid changes",
+    "publisher": "",
+    "url": "https://dphhs.mt.gov/medicaidchanges",
+    "wayback_url": null,
+    "as_of": "2026-12-12",
+    "retrieved_at": "2026-12-12T06:33:51+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/MT/mt-5a5f1f40-2026-12-12.tavily.txt",
+    "text_path": "sources/text/MT/mt-5a5f1f40-2026-12-12.txt",
+    "sha256": "54c83d0f03104dad68a6656f25609c6a4985f4c1904d8550d8e0beabf2ce66c4",
+    "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "mt-e06e50b3-2026-12-12",
+    "jurisdiction": "MT",
+    "title": "Montana DPHHS \u2014 Medicaid changes FAQ",
+    "publisher": "",
+    "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
+    "wayback_url": null,
+    "as_of": "2026-12-12",
+    "retrieved_at": "2026-12-12T06:33:53+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/MT/mt-e06e50b3-2026-12-12.tavily.txt",
+    "text_path": "sources/text/MT/mt-e06e50b3-2026-12-12.txt",
+    "sha256": "57712deb0888500d8080ceae37295cac1c4e5e86cdd71192dc77b4a4a87b7b5f",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]
