@@ -1815,5 +1815,50 @@
     "text_path": "sources/text/MT/mt-e06e50b3-2026-12-12.txt",
     "sha256": "57712deb0888500d8080ceae37295cac1c4e5e86cdd71192dc77b4a4a87b7b5f",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "mt-5a5f1f40-2026-12-13",
+    "jurisdiction": "MT",
+    "title": "Montana DPHHS \u2014 Medicaid changes",
+    "publisher": "",
+    "url": "https://dphhs.mt.gov/medicaidchanges",
+    "wayback_url": null,
+    "as_of": "2026-12-13",
+    "retrieved_at": "2026-12-13T05:14:21+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/MT/mt-5a5f1f40-2026-12-13.tavily.txt",
+    "text_path": "sources/text/MT/mt-5a5f1f40-2026-12-13.txt",
+    "sha256": "5bec1c61e0ddd47a19ff4573aeb9b31124433e82e929f5151e6b8dc84e0051eb",
+    "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "mt-e06e50b3-2026-12-13",
+    "jurisdiction": "MT",
+    "title": "Montana DPHHS \u2014 Medicaid changes FAQ",
+    "publisher": "",
+    "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
+    "wayback_url": null,
+    "as_of": "2026-12-13",
+    "retrieved_at": "2026-12-13T05:14:22+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/MT/mt-e06e50b3-2026-12-13.tavily.txt",
+    "text_path": "sources/text/MT/mt-e06e50b3-2026-12-13.txt",
+    "sha256": "7d80dce0b29e9b1d1c6f8488222591b682fa5c69e153931c62ef46a83d5f8d36",
+    "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ia-8baf74ba-2026-12-13",
+    "jurisdiction": "IA",
+    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
+    "publisher": "",
+    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
+    "wayback_url": null,
+    "as_of": "2026-12-13",
+    "retrieved_at": "2026-12-13T05:14:24+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/IA/ia-8baf74ba-2026-12-13.tavily.txt",
+    "text_path": "sources/text/IA/ia-8baf74ba-2026-12-13.txt",
+    "sha256": "d47213592686db2ce43640f6e6d33b23bc45e620d35a24b4d4f9f71003d21f4b",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]

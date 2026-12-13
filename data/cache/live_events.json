@@ -1984,5 +1984,71 @@
   "classification": "rule change",
   "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
   "affected_cases": []
+ },
+ {
+  "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
+  "title": "Montana DPHHS \u2014 Medicaid changes FAQ",
+  "jurisdiction": "MT",
+  "old_id": "mt-e06e50b3-2026-12-12",
+  "new_id": "mt-e06e50b3-2026-12-13",
+  "old_as_of": "2026-12-12",
+  "new_as_of": "2026-12-13",
+  "added": [
+   "Frequently Asked Questions On July 1, 2026, under the House Reconciliation bill (H.R.",
+   "The FAQ below covers the following topics: Implementation timeline and key dates Overview of community engagement requirements Who is affected by the community engagement requirements Who is excluded Compliance and verification Interaction with other programs Six-month redetermination Appeals and coverage protections Eligibility worker operations and state systems Stakeholder engagement and updates Broader policy and impact Background Montana state leadership, including the Governor and State Legislature, has long demonstrated its commitment to implementing the community engagement requirement.",
+   "The community engagement requirement requires non-excluded adults on Medicaid Expansion, aged 19-64, toparticipate in community engagement activities to keeptheir health coverage.",
+   "Clients can use the following table below to evaluate credit hours to determine reported on a school schedule to determine how many hours they have completed through school if they are taking less than 6 credits: | | | |---|---| | Credit Hour(s) | Monthly Hours of Activity for Community Engagement | | 1 Credit Hour | 13 hours | | 2 Credit Hours | 26 hours | | 3 Credit Hours | 39 hours | | 4 Credit Hours | 52 hours | | 5 Credit Hours | 65 hours | Who has to meet the new community engagement requirement?",
+   "Participating in an alcohol or drug addiction treatment program An individual qualifies for an exclusion based on participation in a drug or alcohol treatment program if they are in a treatment program thatincludes one or more services at or above ASAM Level 2.1 at the time of their application or redetermination.",
+   "Any Medicaid-enrolled provider at a private non-profit organization or institution or anypublicly-operatedcommunity mental health center that provides clinical services at ASAM Level 2.1 or above.",
+   "An individual may qualify forboth of theseexclusions.",
+   "Please reference the verification matrix foradditionalinformation.",
+   "How do I show I meet the community engagement requirement or have an exclusion?",
+   "How does someone with seasonal income verify they met the community engagement requirement?",
+   "Once I'm determined eligible for Medicaid, how often am I required to redetermine my coverage?",
+   "What happens if I can't verify that I've met the community engagement requirement?",
+   "DPHHS will send updated noticesindicatingwhether members need to meet the community engagement requirement, how they can comply, and how to verify they have completed them.",
+   "Members are encouraged to create an account on theSelf ServicePortal and opt-in to email communications.",
+   "Is there a way for providers to see whether a client is eligible/enrolled in Medicaid Expansion vs."
+  ],
+  "removed": [
+   "For more information go to Work4DPHHS.com 1.",
+   "FAQs Frequently Asked Questions On July 1, 2026, under the House Reconciliation bill (H.R.",
+   "The FAQ below covers the following topics: Implementation timeline and key dates Overview of community engagement requirements Who is affected by the community engagement requirements Who is excluded Compliance and verification Interaction with other programs Six-month redetermination Appeals and coverage protections Eligibility worker operations and state systems Stakeholder engagement and updates Broader policy and impact Overview of New Community Engagement Requirements Background Montana state leadership, including the Governor and State Legislature, has long demonstrated its commitment to implementing the community engagement requirement.",
+   "The community engagement requirement requires non-excluded adults on Medicaid Expansion, aged 19-64, to participate in community engagement activities to keep their health coverage.",
+   "Clients can use the following table below to evaluate credit hours to determine reported on a school schedule to determine how many hours they have completed through school if they are taking less than 6 credits: Credit Hour(s)Monthly Hours of Activity for Community Engagement 1 Credit Hour 13 hours 2 Credit Hours 26 hours 3 Credit Hours 39 hours 4 Credit Hours 52 hours 5 Credit Hours 65 hours Who is Affected?",
+   "Who has to meet the new community engagement requirement?",
+   "Participating in an alcohol or drug addiction treatment program An individual qualifies for an exclusion based on participation in a drug or alcohol treatment program if they are in a treatment program that includes one or more services at or above ASAM Level 2.1 at the time of their application or redetermination.",
+   "Any Medicaid-enrolled provider at a private non-profit organization or institution or any publicly-operated community mental health center that provides clinical services at ASAM Level 2.1 or above.",
+   "An individual may qualify for both of these exclusions.",
+   "This does not impact eligibility.",
+   "Compliance and Verification How do I show I meet the community engagement requirement or have an exclusion?",
+   "How doessomeone with seasonal income verify they met the community engagement requirement?",
+   "Six-Month Redetermination Once I'm determined eligible for Medicaid, how often am I required to redetermine my coverage?",
+   "Appeals and Coverage Protection What happens if I can't verify that I've met the community engagement requirement?",
+   "DPHHS will send updated notices indicating whether members need to meet the community engagement requirement, how they can comply, and how to verify they have completed them.",
+   "Members are encouraged to create an account on the Self Service Portal and opt-in to email communications.",
+   "Provider Information Is there a way for providers to see whether a client is eligible/enrolled in Medicaid Expansion vs.",
+   "Please accept these before using the site.",
+   "You can choose for each category to opt-in/out whenever you want.",
+   "All of the data is anonymized and cannot be used to identify you.",
+   "Accept all Reject all Save settings"
+  ],
+  "stale_facts": [
+   "MT.applicability.population",
+   "MT.exemption.sud_treatment_asam"
+  ],
+  "summary": {
+   "headline": "Removed link to external website and added formatting fixes without changing content",
+   "details": [
+    "Removed outdated link \"For more information go to Work4DPHHS.com\" from the page.",
+    "Added missing pipe characters in the credit hour conversion table to fix markdown formatting."
+   ],
+   "who_is_affected": "Medicaid navigators and individuals seeking information about Montana's Medicaid community engagement requirements",
+   "navigator_action": "Continue using existing guidance materials as no substantive rules or processes were altered; disregard the removed external link which was likely redundant.",
+   "substantive": false
+  },
+  "classification": "reworded: cited quotes to update",
+  "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
+  "affected_cases": []
  }
 ]
