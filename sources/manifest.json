@@ -1860,5 +1860,20 @@
     "text_path": "sources/text/IA/ia-8baf74ba-2026-12-13.txt",
     "sha256": "d47213592686db2ce43640f6e6d33b23bc45e620d35a24b4d4f9f71003d21f4b",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ia-8baf74ba-2026-12-14",
+    "jurisdiction": "IA",
+    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
+    "publisher": "",
+    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
+    "wayback_url": null,
+    "as_of": "2026-12-14",
+    "retrieved_at": "2026-12-14T04:24:35+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/IA/ia-8baf74ba-2026-12-14.tavily.txt",
+    "text_path": "sources/text/IA/ia-8baf74ba-2026-12-14.txt",
+    "sha256": "51bc1b15fe9807c61a4bc6ba9fd3b3cb46a0b6c4896d594dc6d9861a35cc39ba",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]

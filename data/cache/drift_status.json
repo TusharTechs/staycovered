@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-12-13T05:14+00:00",
+ "last_checked": "2026-12-14T04:24+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
@@ -19,17 +19,15 @@
    "url": "https://dphhs.mt.gov/medicaidchanges",
    "title": "Montana DPHHS \u2014 Medicaid changes",
    "jurisdiction": "MT",
-   "status": "cosmetic change",
-   "snapshot": "mt-5a5f1f40-2026-12-13",
-   "headline": "Minor wording updates to Medicaid reporting and application sections; no rule changes"
+   "status": "unchanged",
+   "since": "2026-12-13"
   },
   {
    "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
    "title": "Montana DPHHS \u2014 Medicaid changes FAQ",
    "jurisdiction": "MT",
-   "status": "changed",
-   "snapshot": "mt-e06e50b3-2026-12-13",
-   "headline": "Removed link to external website and added formatting fixes without changing content"
+   "status": "unchanged",
+   "since": "2026-12-13"
   },
   {
    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
@@ -42,9 +40,9 @@
    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
    "jurisdiction": "IA",
-   "status": "cosmetic change",
-   "snapshot": "ia-8baf74ba-2026-12-13",
-   "headline": "Iowa updated formatting and added clarification that volunteer hours count toward community engagement requirements, but kept all eligibility rules and processes unchanged."
+   "status": "changed",
+   "snapshot": "ia-8baf74ba-2026-12-14",
+   "headline": "Formatting updates to exemption list and contact info display; no policy changes"
   },
   {
    "url": "https://pathways.georgia.gov/about-pathways/faqs",
@@ -62,6 +60,6 @@
   }
  ],
  "changes_today": 1,
- "total_live_changes": 33,
+ "total_live_changes": 34,
  "method": "Tavily Extract (advanced)"
 }

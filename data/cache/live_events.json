@@ -2050,5 +2050,47 @@
   "classification": "reworded: cited quotes to update",
   "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
   "affected_cases": []
+ },
+ {
+  "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
+  "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
+  "jurisdiction": "IA",
+  "old_id": "ia-8baf74ba-2026-12-13",
+  "new_id": "ia-8baf74ba-2026-12-14",
+  "old_as_of": "2026-12-13",
+  "new_as_of": "2026-12-14",
+  "added": [
+   "NOTE: Pregnant or had a baby in the last 12 months while on Iowa Medicaid Caregivers of children under 14 or someone with a disability Participating in a drug or alcohol treatment program Participants in SNAP or FIP work programs Veterans rated as totally disabled Individuals currently or recently in jail or prison <!--THE END--> Update your contact information.",
+   "To report a change call 1-877-347-5678 or by emailing [\\[email protected\\]](https://hhs.iowa.gov/cdn-cgi/l/email-protection#662f2b253525260e0e15480f09110748010910) Volunteer Iowa'splatform provides an easy way to find and sign up for local volunteer opportunities that qualify toward these requirements.",
+   "Get Connected Iowa HHS will contact you if they need information about your Community Engagement activities.",
+   "<!--THE END--> Call 1-877-347-5678 Monday through Friday from 8:00 a.m."
+  ],
+  "removed": [
+   "Official State of Iowa Website Agencies A-Z Programs & Services Health & Human Services Notice, Payment System Update Some payments may be delayed while the State restores its payment system.",
+   "There is no indication that personal information or State systems were affected.",
+   "Published on December 10, 2026 Press Release from Governor Reynolds IHAWP Community Engagement Requirements On this page...",
+   "Pregnant or had a baby in the last 12 months while on Iowa Medicaid Caregivers of children under 14 or someone with a disability Participating in a drug or alcohol treatment program Participants in SNAP or FIP work programs Veterans rated as totally disabled Individuals currently or recently in jail or prison Update your contact information.",
+   "To report a change call 1-877-347-5678 or by emailing [[email protected]](/cdn-cgi/l/email-protection#7d34303e2e3e3d15150e5314120a1c531a120b) Participants can meet the community engagement requirements by completing approved volunteer hours.",
+   "Volunteer Iowa's Get Connected platform provides an easy way to find and sign up for local volunteer opportunities that qualify toward these requirements.",
+   "Iowa HHS will contact you if they need information about your Community Engagement activities.",
+   "Call 1-877-347-5678 Monday through Friday from 8:00 a.m."
+  ],
+  "stale_facts": [
+   "IA.process.resources"
+  ],
+  "summary": {
+   "headline": "Formatting updates to exemption list and contact info display; no policy changes",
+   "details": [
+    "The exemption categories (pregnancy, caregiving, treatment programs, etc.) remain unchanged but are now formatted differently with HTML comment markers.",
+    "The email protection link was updated from a relative path to an absolute URL, though the underlying email address remains the same.",
+    "Volunteer Iowa's Get Connected platform description was slightly reworded but retains the same meaning and function."
+   ],
+   "who_is_affected": "Iowa Medicaid members subject to community engagement requirements",
+   "navigator_action": "No action needed; continue assisting members with exemption verification and volunteer hour reporting as before.",
+   "substantive": false
+  },
+  "classification": "reworded: cited quotes to update",
+  "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
+  "affected_cases": []
  }
 ]
