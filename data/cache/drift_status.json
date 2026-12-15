@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-12-14T04:24+00:00",
+ "last_checked": "2026-12-15T10:49+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
@@ -40,9 +40,8 @@
    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
    "jurisdiction": "IA",
-   "status": "changed",
-   "snapshot": "ia-8baf74ba-2026-12-14",
-   "headline": "Formatting updates to exemption list and contact info display; no policy changes"
+   "status": "unchanged",
+   "since": "2026-12-14"
   },
   {
    "url": "https://pathways.georgia.gov/about-pathways/faqs",
@@ -59,7 +58,7 @@
    "since": "2026-11-19"
   }
  ],
- "changes_today": 1,
+ "changes_today": 0,
  "total_live_changes": 34,
  "method": "Tavily Extract (advanced)"
 }
