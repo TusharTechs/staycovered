@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-12-16T06:34+00:00",
+ "last_checked": "2026-12-16T21:45+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
@@ -19,9 +19,9 @@
    "url": "https://dphhs.mt.gov/medicaidchanges",
    "title": "Montana DPHHS \u2014 Medicaid changes",
    "jurisdiction": "MT",
-   "status": "changed",
+   "status": "cosmetic change",
    "snapshot": "mt-5a5f1f40-2026-12-16",
-   "headline": "Added FAQ section and clarified paper application option under \"How to Apply\"; added note about requesting up to three months of retroactive coverage upon application submission."
+   "headline": "Minor formatting fixes applied to Medicaid work requirement page; no rule changes detected"
   },
   {
    "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
@@ -29,7 +29,7 @@
    "jurisdiction": "MT",
    "status": "cosmetic change",
    "snapshot": "mt-e06e50b3-2026-12-16",
-   "headline": "FAQ structure revised with minor wording fixes and added privacy notice; no rule changes detected"
+   "headline": "Removed link to external website and added formatting/table structure while preserving content"
   },
   {
    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
@@ -60,7 +60,7 @@
    "since": "2026-11-19"
   }
  ],
- "changes_today": 1,
+ "changes_today": 0,
  "total_live_changes": 35,
  "method": "Tavily Extract (advanced)"
 }

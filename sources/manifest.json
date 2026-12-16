@@ -1884,11 +1884,11 @@
     "url": "https://dphhs.mt.gov/medicaidchanges",
     "wayback_url": null,
     "as_of": "2026-12-16",
-    "retrieved_at": "2026-12-16T06:34:04+00:00",
+    "retrieved_at": "2026-12-16T21:45:08+00:00",
     "content_type": "text/plain",
     "raw_path": "sources/raw/MT/mt-5a5f1f40-2026-12-16.tavily.txt",
     "text_path": "sources/text/MT/mt-5a5f1f40-2026-12-16.txt",
-    "sha256": "54c83d0f03104dad68a6656f25609c6a4985f4c1904d8550d8e0beabf2ce66c4",
+    "sha256": "66c71249ef74a3736ae15ada869926e98fa72f4ccf250fd9bcded165bd0dd527",
     "notes": "captured by drift-watch via tavily-extract"
   },
   {
@@ -1899,11 +1899,11 @@
     "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
     "wayback_url": null,
     "as_of": "2026-12-16",
-    "retrieved_at": "2026-12-16T06:34:07+00:00",
+    "retrieved_at": "2026-12-16T21:45:11+00:00",
     "content_type": "text/plain",
     "raw_path": "sources/raw/MT/mt-e06e50b3-2026-12-16.tavily.txt",
     "text_path": "sources/text/MT/mt-e06e50b3-2026-12-16.txt",
-    "sha256": "57712deb0888500d8080ceae37295cac1c4e5e86cdd71192dc77b4a4a87b7b5f",
+    "sha256": "7d80dce0b29e9b1d1c6f8488222591b682fa5c69e153931c62ef46a83d5f8d36",
     "notes": "captured by drift-watch via tavily-extract"
   }
 ]
