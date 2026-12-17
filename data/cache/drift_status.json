@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-12-16T21:45+00:00",
+ "last_checked": "2026-12-17T18:26+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
@@ -19,17 +19,15 @@
    "url": "https://dphhs.mt.gov/medicaidchanges",
    "title": "Montana DPHHS \u2014 Medicaid changes",
    "jurisdiction": "MT",
-   "status": "cosmetic change",
-   "snapshot": "mt-5a5f1f40-2026-12-16",
-   "headline": "Minor formatting fixes applied to Medicaid work requirement page; no rule changes detected"
+   "status": "unchanged",
+   "since": "2026-12-16"
   },
   {
    "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
    "title": "Montana DPHHS \u2014 Medicaid changes FAQ",
    "jurisdiction": "MT",
-   "status": "cosmetic change",
-   "snapshot": "mt-e06e50b3-2026-12-16",
-   "headline": "Removed link to external website and added formatting/table structure while preserving content"
+   "status": "unchanged",
+   "since": "2026-12-16"
   },
   {
    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
