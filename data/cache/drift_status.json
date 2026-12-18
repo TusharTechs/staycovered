@@ -1,12 +1,13 @@
 {
- "last_checked": "2026-12-17T18:26+00:00",
+ "last_checked": "2026-12-18T18:08+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
    "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
    "jurisdiction": "NE",
-   "status": "unchanged",
-   "since": "2026-12-04"
+   "status": "possible partial capture",
+   "since": "2026-12-04",
+   "note": "page text shrank from 3622 to 1493 words; held for re-check tomorrow before any case is flagged"
   },
   {
    "url": "https://dhhs.ne.gov/Documents/MLTC-WR-Requirements-FAQ.pdf",
