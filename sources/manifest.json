@@ -1905,5 +1905,35 @@
     "text_path": "sources/text/MT/mt-e06e50b3-2026-12-16.txt",
     "sha256": "7d80dce0b29e9b1d1c6f8488222591b682fa5c69e153931c62ef46a83d5f8d36",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ne-88f65eb8-2026-12-19",
+    "jurisdiction": "NE",
+    "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
+    "publisher": "",
+    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+    "wayback_url": null,
+    "as_of": "2026-12-19",
+    "retrieved_at": "2026-12-19T17:38:54+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/NE/ne-88f65eb8-2026-12-19.tavily.txt",
+    "text_path": "sources/text/NE/ne-88f65eb8-2026-12-19.txt",
+    "sha256": "35e379be58c53fbc934bb6f2096fb3f04d3500a42e60247045dfff1fda5240f5",
+    "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "us-1bc44268-2026-12-19",
+    "jurisdiction": "US",
+    "title": "Medicaid.gov \u2014 Community engagement",
+    "publisher": "",
+    "url": "https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement",
+    "wayback_url": null,
+    "as_of": "2026-12-19",
+    "retrieved_at": "2026-12-19T17:38:58+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/US/us-1bc44268-2026-12-19.tavily.txt",
+    "text_path": "sources/text/US/us-1bc44268-2026-12-19.txt",
+    "sha256": "8511c0e383fd23bbd66543e9609f71b82bbe160482e428456e8a91aa41ddadb7",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]

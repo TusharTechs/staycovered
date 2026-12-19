@@ -1,13 +1,13 @@
 {
- "last_checked": "2026-12-18T18:08+00:00",
+ "last_checked": "2026-12-19T17:38+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
    "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
    "jurisdiction": "NE",
-   "status": "possible partial capture",
-   "since": "2026-12-04",
-   "note": "page text shrank from 3622 to 1493 words; held for re-check tomorrow before any case is flagged"
+   "status": "changed",
+   "snapshot": "ne-88f65eb8-2026-12-19",
+   "headline": "Nebraska removed detailed descriptions of work requirements, exemptions, reporting methods, and verification processes while retaining core policy language."
   },
   {
    "url": "https://dhhs.ne.gov/Documents/MLTC-WR-Requirements-FAQ.pdf",
@@ -34,8 +34,9 @@
    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
    "title": "Arkansas DHS \u2014 ARHOME community engagement requirement",
    "jurisdiction": "AR",
-   "status": "unchanged",
-   "since": "2026-12-06"
+   "status": "possible partial capture",
+   "since": "2026-12-06",
+   "note": "page text shrank from 3586 to 673 words; held for re-check tomorrow before any case is flagged"
   },
   {
    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
@@ -55,11 +56,12 @@
    "url": "https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement",
    "title": "Medicaid.gov \u2014 Community engagement",
    "jurisdiction": "US",
-   "status": "unchanged",
-   "since": "2026-11-19"
+   "status": "changed",
+   "snapshot": "us-1bc44268-2026-12-19",
+   "headline": "Removed requirement for states to condition Medicaid eligibility on community engagement starting January 1, 2027 under Working Families Tax Cut legislation"
   }
  ],
- "changes_today": 0,
- "total_live_changes": 35,
+ "changes_today": 2,
+ "total_live_changes": 37,
  "method": "Tavily Extract (advanced)"
 }
