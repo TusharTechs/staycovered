@@ -1935,5 +1935,35 @@
     "text_path": "sources/text/US/us-1bc44268-2026-12-19.txt",
     "sha256": "8511c0e383fd23bbd66543e9609f71b82bbe160482e428456e8a91aa41ddadb7",
     "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ar-8f8aeebe-2026-12-20",
+    "jurisdiction": "AR",
+    "title": "Arkansas DHS \u2014 ARHOME community engagement requirement",
+    "publisher": "",
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
+    "wayback_url": null,
+    "as_of": "2026-12-20",
+    "retrieved_at": "2026-12-20T17:47:21+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/AR/ar-8f8aeebe-2026-12-20.tavily.txt",
+    "text_path": "sources/text/AR/ar-8f8aeebe-2026-12-20.txt",
+    "sha256": "0c9d96ac9e8365dd49ee2ae959b357e92019cd8f0d9ccdf030ecf04b89238d8e",
+    "notes": "captured by drift-watch via tavily-extract"
+  },
+  {
+    "id": "ia-8baf74ba-2026-12-20",
+    "jurisdiction": "IA",
+    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
+    "publisher": "",
+    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
+    "wayback_url": null,
+    "as_of": "2026-12-20",
+    "retrieved_at": "2026-12-20T17:47:24+00:00",
+    "content_type": "text/plain",
+    "raw_path": "sources/raw/IA/ia-8baf74ba-2026-12-20.tavily.txt",
+    "text_path": "sources/text/IA/ia-8baf74ba-2026-12-20.txt",
+    "sha256": "d339c85920de34a5407426475975c933c8fcb3b93a79c066a5bd1233e055ea45",
+    "notes": "captured by drift-watch via tavily-extract"
   }
 ]
