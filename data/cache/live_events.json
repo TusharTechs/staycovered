@@ -2330,5 +2330,180 @@
   "classification": "rule change",
   "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
   "affected_cases": []
+ },
+ {
+  "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+  "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
+  "jurisdiction": "NE",
+  "old_id": "ne-88f65eb8-2026-12-19",
+  "new_id": "ne-88f65eb8-2026-12-21",
+  "old_as_of": "2026-12-19",
+  "new_as_of": "2026-12-21",
+  "added": [
+   "What you need to know Page Content H.R.",
+   "Sections on this page 1.",
+   "Understanding Work Requirements 2.",
+   "How do I know if I'm exempt?",
+   "How can I meet Work Requirements?",
+   "Reporting Changes to DHHS 5.",
+   "Work Requirements Resources 6.",
+   "Community Presentations (Videos) Attention: Temporary Hardship Exemptions in Effect for 14 Counties Medicaid members and new applicants who are eligible under Medicaid expansion are temporarily exempt from completing work requirements if they lived in the following counties during a qualifying month: Arthur, Buffalo, Dawson, Fillmore, Gage, Garden, Grant, Howard, Jefferson, Lincoln, Morrill, Nemaha, Thayer, Thurston.",
+   "Go to Temporary Hardships underHow do I Know if I'm Exempt?",
+   "Understanding Work Requirements For an overview of the new Medicaid work requirements, please watch this video.Click herefor the Spanish video.",
+   "Video 1 Do I have to meet Work Requirements?",
+   "People enrolled through Medicaid expansion are Medicaid members who: Are between age 19 and 64 Are not pregnant Do not have a disability Are not enrolled in Medicare Meet income limits (earn up to 138% of the federal poverty level or about $22,025 per year for one person or $45,540 for a family of four) Are U.S.",
+   "citizens or meet immigration rules Work requirements only apply to you if you are applying for or already have Medicaid coverage through Medicaid expansion.",
+   "Exemptions You may not need to complete work requirement activities if: You are under age 26 and aged out of foster care You are a member of a federally recognized Native American tribe, an Urban Indian, a California Indian, or if you receive services through the Indian Health Service (IHS) You are a parent or caretaker of a child age 13 or younger You are caring for a person with a disability You are a veteran with a total disability rating Watch this video for an explanation of work requirement exemptions.",
+   "Click herefor the Spanish video.",
+   "Video 2 You are medically frail or have special medical needs.",
+   "This can mean: You are blind or have a disability You have a substance use disorder You have a disabling mental health condition You have a serious or complex medical condition You have a serious physical, intellectual, or developmental disability You are in a household that gets supplemental nutrition assistance program (SNAP) or Temporary Assistance for Needy Families (TANF) benefits and are compliant under certain conditions with work requirements You are in a qualified drug or alcohol treatment program You are in jail or recently released (within 90 days of a qualifying month) You are pregnant or are up to 12 months postpartum (and you had Medicaid when you were pregnant) Other mandatory exceptions may apply.",
+   "Temporary Hardships You may be excused from completing work requirements if you have met any of the following temporary hardship reasons in a qualifying month.",
+   "Medical Hardships - You must submit a declaration to DHHS (online, by phone, by mail, or in person) if: You have been hospitalized or lived in a nursing home.",
+   "You or a dependent have had to travel outside your community to get care for a serious health condition.",
+   "County-Based Hardships - DHHS will automatically excuse you if you resided in a county during the time one of the following hardships was in effect: Your county has been under an emergency declaration.",
+   "Your county has had a high unemployment rate (up to 8% or 1.5 times the national unemployment rate).",
+   "Watch this video for an explanation of temporary hardship exemptions.Click herefor the Spanish video.",
+   "Video 3 Counties Currently Under Temporary Hardships: Dawson,Arthur, Grant, Garden, Lincoln, Morrill, Buffalo, Fillmore, Gage, Howard, Jefferson, Nemaha, Thayer, Thurston If you have resided in one of these counties during a qualifying month while a temporary hardship was in effect and you lost your Medicaid coverage because of not meeting work requirements, DHHS will reprocess your application or renewal.",
+   "Hardship typeCounty/CountiesDatesWho qualifies for this exemption?"
+  ],
+  "removed": [
+   "Medicaid members and new applicants who are eligible under Medicaid expansion are temporarily exempt from completing work requirements if they lived in the following counties during a qualifying month: Arthur, Buffalo, Dawson, Fillmore, Gage, Garden, Grant, Howard, Jefferson, Lincoln, Morrill, Nemaha, Thayer, Thurston.",
+   "Go to Temporary Hardships under How do I Know if I'm Exempt?",
+   "For an overview of the new Medicaid work requirements, please watch this video.",
+   "Do I have to meet Work Requirements?",
+   "People enrolled through Medicaid expansion are Medicaid members who: Work requirements only apply to you if you are applying for or already have Medicaid coverage through Medicaid expansion.",
+   "You may not need to complete work requirement activities if: Other mandatory exceptions may apply.",
+   "You may be excused from completing work requirements if you have met any of the followingtemporary hardship reasons in a qualifying month.",
+   "Medical Hardships - You must submit a declaration to DHHS (online, by phone, by mail, or in person) if: County-Based Hardships - DHHS will automatically excuse you if you resided in a county during the time one of the following hardships was in effect: Counties Currently Under Temporary Hardships: Dawson, Arthur, Grant, Garden, Lincoln, Morrill, Buffalo, Fillmore, Gage, Howard, Jefferson, Nemaha, Thayer, Thurston If you have resided in one of these counties during a qualifying month while a temporary hardship was in effect and you lost your Medicaid coverage because of not meeting work requirements, DHHS will reprocess your application or renewal.",
+   "New Applicants - You qualify for this exemption if you have applied for Medicaid since April 2026 and you lived in Dawson County during the calendar month before you applied.",
+   "New Applicants - You qualify for this exemption if you lived in one of these counties during April 2026 and you applied for Medicaid in May 2026.",
+   "New Applicants - You qualify for this exemption if you lived in one of these counties during May 2026 and you applied for Medicaid in June 2026.",
+   "Work requirement activities include: You must spend at least 80 hours in at least one calendar month doing one of these activities or attending school or an apprenticeship at least half time.",
+   "You can also meet work requirements if you are working and earn $580 in a calendar month.",
+   "You can also meet work requirements if your average monthly income from working over the last six months from seasonal work is at least $580, regardless of the number of hours worked.",
+   "For more information, read the\"How Can You Meet Work Requirements?\" One-Pager.",
+   "When do I have to meet Work Requirements?",
+   "If you apply for Medicaid on or after May 1, 2026, and you qualify for the Medicaid expansion group, the Medicaid work requirement review period is either the calendar month you apply or the calendar month before you apply.",
+   "If you have Medicaid through Medicaid expansion, DHHS will check to see if you've met work requirements as part of your Medicaid renewal.",
+   "How do I show that I've met Work Requirements?",
+   "You can respond to the notice and provide your information by: The most important thing to do is check your mail, email, and text messages regularly in case DHHS requests information.",
+   "If DHHS does not send you a request, then you do not have to send additional information about work requirements.",
+   "If you're a Nebraska Medicaid member, you must report changes that impact your eligibility.",
+   "If DHHS requests information from you or you need to report a change that affects your Medicaid eligibility, you can do it: Community service is one of the ways to meet work requirements.",
+   "Medicaid members and applicants can use iServe to submit Medicaid applications or renewals, check their benefits, view notifications from DHHS, and more.",
+   "The Nebraska Department of Labor has resources available online for people that need help finding a job."
+  ],
+  "stale_facts": [
+   "NE.exemption.temporary_hardship.dawson_table",
+   "NE.exemption.temporary_hardship.severe_weather_counties",
+   "NE.exemption.temporary_hardship.wildfire_counties",
+   "NE.income_alternative.monthly_580",
+   "NE.income_alternative.seasonal_six_month_average"
+  ],
+  "summary": {
+   "headline": "Nebraska added detailed structure and clarification to Medicaid work requirements page, including specific hardship types, dates, and reporting methods, but kept core rules unchanged.",
+   "details": [
+    "Added structured sections and headings to organize content (e.g., 'Understanding Work Requirements', 'How do I know if I'm exempt?').",
+    "Clarified eligibility for Medicaid expansion with specific criteria (age 19\u201364, not pregnant, no disability, not on Medicare, income limits, citizenship/immigration status).",
+    "Added new exemption categories: under 26 and aged out of foster care, tribal membership, parent/caretaker of child \u226413, caregiver for disabled person, veteran with total disability rating.",
+    "Expanded medical hardship exemptions to include blindness, disability, substance use disorder, mental health condition, serious/complex medical condition, physical/intellectual/developmental disability, SNAP/TANF compliance, drug/alcohol treatment, recent incarceration (within 90 days), pregnancy/postpartum (up to 12 months).",
+    "Specified three types of county-based temporary hardships with start/end dates and qualifying conditions: high unemployment in Dawson County (started Feb 1, 2026, ongoing until unemployment drops), emergency declaration (wildfires) in Arthur, Grant, Garden, Lincoln, Morrill (Mar 1\u2013Apr 30, 2026), emergency declaration (severe weather) in Buffalo, Fillmore, Gage, Howard, Jefferson, Nemaha, Thayer, Thurston (May 1\u2013May 31, 2026).",
+    "Added new reporting methods: scanning QR code in notice, visiting iServe online, mail, phone (with specific numbers and TTY/fax), in-person at local DHHS office.",
+    "Added detailed list of Work Requirements Resources including forms, notices, outreach materials, and verification documents (English/Spanish).",
+    "Retained all original work requirement rules: 80 hours/month or $580/month income or seasonal average income \u2265$580 over 6 months.",
+    "Retained original temporary hardship exemption logic for the same 14 counties and reclamation of coverage if lost due to work requirements during hardship."
+   ],
+   "who_is_affected": "Medicaid members and applicants eligible under Medicaid expansion in Nebraska, particularly those in the 14 counties with temporary hardships or seeking exemptions based on medical, categorical, or situational criteria.",
+   "navigator_action": "Navigators should continue to assist clients with existing work requirement compliance and exemption processes; no action needed for open cases as substantive rules (hours, income, exemptions, deadlines) remain unchanged.",
+   "substantive": false
+  },
+  "classification": "reworded: cited quotes to update",
+  "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
+  "affected_cases": [
+   {
+    "case_id": "aisha-mohammed",
+    "client_name": "Aisha Mohammed",
+    "reasons": [
+     "uses rules that changed: NE.income_alternative.monthly_580"
+    ]
+   },
+   {
+    "case_id": "dani-ortiz",
+    "client_name": "Dani Ortiz",
+    "reasons": [
+     "uses rules that changed: NE.income_alternative.monthly_580"
+    ]
+   },
+   {
+    "case_id": "james-carter",
+    "client_name": "James Carter",
+    "reasons": [
+     "uses rules that changed: NE.income_alternative.monthly_580, NE.income_alternative.seasonal_six_month_average"
+    ]
+   },
+   {
+    "case_id": "kayla-brooks",
+    "client_name": "Kayla Brooks",
+    "reasons": [
+     "uses rules that changed: NE.income_alternative.monthly_580"
+    ]
+   },
+   {
+    "case_id": "maria-lopez",
+    "client_name": "Maria Lopez",
+    "reasons": [
+     "uses rules that changed: NE.income_alternative.monthly_580"
+    ]
+   },
+   {
+    "case_id": "robert-nguyen",
+    "client_name": "Robert Nguyen",
+    "reasons": [
+     "uses rules that changed: NE.income_alternative.monthly_580"
+    ]
+   },
+   {
+    "case_id": "tom-becker",
+    "client_name": "Tom Becker",
+    "reasons": [
+     "uses rules that changed: NE.income_alternative.monthly_580"
+    ]
+   }
+  ]
+ },
+ {
+  "url": "https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement",
+  "title": "Medicaid.gov \u2014 Community engagement",
+  "jurisdiction": "US",
+  "old_id": "us-1bc44268-2026-12-19",
+  "new_id": "us-1bc44268-2026-12-21",
+  "old_as_of": "2026-12-19",
+  "new_as_of": "2026-12-21",
+  "added": [
+   "Community Engagement As required by Section 71119 of Public Law 119-21 (Working Families Tax Cut legislation), beginning January 1, 2027, states must condition Medicaid eligibility for \"applicable individuals\" on their demonstration of community engagement, unless a state opts to implement community engagement sooner.",
+   "Resources Eligibility Made Easy (Emmy): CMS support for states Public Law 119-21 (Working Families Tax Cut Legislation) Working Families Tax Cut Legislation Summary CIB"
+  ],
+  "removed": [
+   "Image 3 Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website.",
+   "Share sensitive information only on official, secure websites.",
+   "![Image 4: Medicaid.gov: Keeping America Healthy](https://www.medicaid.gov/ \"Home\") Menu Search Medicaid.gov Image 5: Search FAQs Image 6: Close Federal Policy Guidance Resources for States View all in Resources for States Rural Health Transformation Program (RHTP) Working Families Tax Cut Legislation View all in Working Families Tax Cut Legislation Community Engagement Innovation Accelerator Program View all in Innovation Accelerator Program Program Areas Functional Areas Medicaid State Technical Assistance View all in Medicaid State Technical Assistance Health Home Information Resource Center Medicaid & School Based Services TA to develop, implement, and promote access to an evidence-based continuum of crisis care in Medicaid and CHIP MAC Learning Collaboratives View all in MAC Learning Collaboratives Data Analytics Expanding Coverage Exchange Innovators Federally Facilitated Marketplace Value-Based Purchasing Managed Care Review (MC-Review) View all in Managed Care Review (MC-Review) Managed Care Review (MC-Review) Frequently Asked Questions (FAQs) Disaster Response Toolkit View all in Disaster Response Toolkit State Plan Flexibilities Using Section 1115 Demonstrations for Disaster Response Home & Community-Based Services in Public Health Emergencies Federal Disaster Resources Section 1135 Waiver Flexibilities Eligibility, Enrollment, and Renewal Tools and Resources View all in Eligibility, Enrollment, and Renewal Tools and Resources Application and Fair Hearings Resources Renewal Strategies and Tools Medicaid and CHIP Renewal Compliance Medicaid and CHIP Seamless Transitions Medicaid/Marketplace Coordination Coronavirus Disease 2019 (COVID-19) View all in Coronavirus Disease 2019 (COVID-19) ARCHIVED: Unwinding and Returning to Regular Operations after COVID-19 Renew Your Medicaid or CHIP Coverage Medicaid and CHIP Resources State Waiver and Amendment Approvals Tools and Checklists for States Other Agency Guidance Press Releases SPA and 1915 Waiver Processing View all in SPA and 1915 Waiver Processing SPA and 1915 Waiver Processing Statistics 1915 Waiver Toolkit CHIP SPA Toolkit Medicaid SPA Toolkit Medicaid and CHIP Eligibility & Enrollment Webinars Medicaid and CHIP Program Portal View all in Medicaid and CHIP Program Portal Eligibility & Administration SPA Implementation Guides Medicaid Data Collection Tool (MDCT) Portal Medicaid/CHIP State Plan Amendments Medicaid & CHIP PDF Repository CMCS Medicaid and CHIP All State Calls View all in CMCS Medicaid and CHIP All State Calls 2026 All State Calls 2025 All State Calls 2024 All State Calls 2023 All State Calls 2022 All State Calls 2021 All State Calls 2020 All State Calls Medicaid View all in Medicaid Medicaid State Plan Amendments Access to Care View all in Access to Care Medicaid Advisory Committees & Beneficiary Advisory Councils Home and Community-Based Services (HCBS) Provisions Documentation of Access to Care and Service Payment Rates Previous Rules and RFIs Other Resources Program Integrity View all in Program Integrity Affordable Care Act Program Integrity Provisions Cost Sharing View all in Cost Sharing Cost Sharing Exemptions Out of Pocket Costs Indian Health & Medicaid View all in Indian Health & Medicaid History Indian Health Care Improvement Act American Recovery & Reinvestment Act Tribal Affairs Guidance & Resources Outreach Tools View all in Outreach Tools Supporting Enrollment Efforts Helping Connect Enrollees to Care Living Well Medicaid and CHIP Renewals Quality of Care View all in Quality of Care Investing in Health Outcomes Medicaid and CHIP Managed Care Quality Quality Improvement Performance Measurement Data Products Core Set Data Dashboard Enrollment Strategies View all in Enrollment Strategies Continuous Eligibility Express Lane Eligibility Lawfully Residing Immigrant Children & Pregnant Women Presumptive Eligibility Home & Community Based Services View all in Home & Community Based Services Home & Community Based Services Authorities Home and Community-Based Services (HCBS) Quality HCBS Training Home & Community Based Services Guidance & Additional Resources Statewide Transition Plans Technical Assistance National Medicaid & CHIP Program Information View all in National Medicaid & CHIP Program Information Medicaid & CHIP Eligibility Levels Medicaid & CHIP Enrollment Data Medicaid & CHIP Marketplace Interactions Targeted Enrollment Strategies Eligibility Verification Policies Section 1115 Demonstrations View all in Section 1115 Demonstrations Section 1115 Learning Collaborative 1115 Demonstration Monitoring & Evaluation State Waivers List Section 1115 Demonstrations: Substance Use Disorders Section 1115 Demonstrations: Serious Mental Illness and Serious Emotional Disturbance Coronavirus Disease 2019 (COVID-19): Section 1115 Demonstrations Health Related Social Needs Reentry/Justice-Involved Budget Neutrality Managed Care View all in Managed Care Managed Care Authorities Enrollment Report Managed Care Entities Guidance Managed LTSS Profiles & Program Features Technical Assistance Eligibility Policy View all in Eligibility Policy Estate Recovery MAGI Conversion Plan Seniors & Medicare and Medicaid Enrollees Verification Plans Minimum Essential Coverage Spousal Impoverishment Medicaid Third Party Liability & Coordination of Benefits Medicaid Eligibility Quality Control Program Financial Management View all in Financial Management Payment Limit Demonstrations Disproportionate Share Hospitals Medicaid Administrative Claiming State Budget & Expenditure Reporting for Medicaid and CHIP Provider Preventable Conditions Actuarial Report on the Financial Outlook for Medicaid Certified Community Behavioral Health Clinic (CCBHC) Demonstration Data & Systems View all in Data & Systems MACBIS Medicaid Information Technology Architecture Medicaid Management Information System MES Compliance and Reapproval Process MES Community of Practice (CoP) Medicaid Enterprise Reuse Health Information Technology Health Information Exchange IT Procurement Opportunities Streamlined Modular Certification Roadmap of Select Medicaid and CHIP Policy Implementation Dates MES Templates Multi-OPDIV Submissions Benefits View all in Benefits Alternative Benefit Plan Coverage Autism Services Behavioral Health Services Dental Care Early and Periodic Screening, Diagnostic, and Treatment Hospice Benefits Mandatory & Optional Medicaid Benefits Prevention Telehealth Assurance of Transportation Reentry Services for Incarcerated Individuals Prescription Drugs View all in Prescription Drugs Branded Prescription Drug Fee Program Drug Utilization Review Federal Upper Limit Medicaid Drug Policy Medicaid Drug Rebate Program Pharmacy Pricing Program Releases Retail Price Survey State Drug Utilization Data State Prescription Drug Resources Long Term Services & Supports View all in Long Term Services & Supports Health Homes Person-Centered Hospital Discharge Model Person-Centered Planning Grants State Profile Tool Grant Balancing Long Term Services & Supports Integrating Care Medicaid Employment Initiatives Institutional Long Term Care Money Follows the Person Program of All-Inclusive Care for the Elderly Alternatives to Psychiatric Residential Treatment Facilities Demonstration Reports & Evaluations Self-Directed Services Direct Care Workforce CHIP View all in CHIP CHIP State Program Information CHIP State Plan Amendments Benefits CCTAG Cost Sharing CHIP Eligibility & Enrollment View all in CHIP Eligibility & Enrollment Waiting Periods Continuous Eligibility (CE) Enrollment Strategies Substitution Strategies Financing CHIP Managed Care CHIP Quality & Performance Reports & Evaluations Basic Health Program State Overviews View all in State Overviews Scorecard State Profiles Medicaid MAGI & CHIP Application Processing Time About Us View all in About Us Get Help with Medicaid & CHIP Contact Us View all in Contact Us Leadership Center for Medicaid and CHIP Services Program History and Prior Initiatives Search Medicaid.gov Image 7: Search FAQs 1.",
+   "Resources For States 3.",
+   "Working Families Tax Cut Legislation 4.",
+   "Community Engagement Community Engagement Community Engagement Outreach Materials Pledges from Medicaid Technology Companies Community Engagement As required by Section 71119 of Public Law 119-21 (Working Families Tax Cut legislation), beginning January 1, 2027, states must condition Medicaid eligibility for \"applicable individuals\" on their demonstration of community engagement, unless a state opts to implement community engagement sooner.",
+   "7500 Security Boulevard Baltimore, MD 21244 Feedback"
+  ],
+  "stale_facts": [],
+  "summary": {
+   "headline": "Community engagement requirement clarified as effective January 1, 2027 under new law",
+   "details": [
+    "The community engagement requirement is now explicitly tied to Section 71119 of Public Law 119-21 (Working Families Tax Cut legislation), with an effective date of January 1, 2027, unless a state chooses earlier implementation."
+   ],
+   "who_is_affected": "States administering Medicaid and applicable individuals subject to eligibility conditions",
+   "navigator_action": "No immediate action needed for open cases; continue current eligibility processes until state-specific implementation begins.",
+   "substantive": true
+  },
+  "classification": "rule change",
+  "reviewed": "automatic (single judgement; re-run scripts/review_drift.py for a 3-vote review)",
+  "affected_cases": []
  }
 ]

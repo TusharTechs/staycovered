@@ -1,12 +1,13 @@
 {
- "last_checked": "2026-12-20T17:47+00:00",
+ "last_checked": "2026-12-21T21:41+00:00",
  "pages": [
   {
    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
    "title": "Nebraska DHHS \u2014 Medicaid Work Requirements",
    "jurisdiction": "NE",
-   "status": "unchanged",
-   "since": "2026-12-19"
+   "status": "changed",
+   "snapshot": "ne-88f65eb8-2026-12-21",
+   "headline": "Nebraska added detailed structure and clarification to Medicaid work requirements page, including specific hardship types, dates, and reporting methods, but kept core rules unchanged."
   },
   {
    "url": "https://dhhs.ne.gov/Documents/MLTC-WR-Requirements-FAQ.pdf",
@@ -33,17 +34,15 @@
    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
    "title": "Arkansas DHS \u2014 ARHOME community engagement requirement",
    "jurisdiction": "AR",
-   "status": "changed",
-   "snapshot": "ar-8f8aeebe-2026-12-20",
-   "headline": "Added specific requirements and examples for meeting the ARHOME Community Engagement and Work Requirement through volunteering"
+   "status": "unchanged",
+   "since": "2026-12-20"
   },
   {
    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
    "title": "Iowa HHS \u2014 IHAWP community engagement requirements",
    "jurisdiction": "IA",
-   "status": "cosmetic change",
-   "snapshot": "ia-8baf74ba-2026-12-20",
-   "headline": "Updated file size for provider-focused FAQ PDF download"
+   "status": "unchanged",
+   "since": "2026-12-20"
   },
   {
    "url": "https://pathways.georgia.gov/about-pathways/faqs",
@@ -56,12 +55,12 @@
    "url": "https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement",
    "title": "Medicaid.gov \u2014 Community engagement",
    "jurisdiction": "US",
-   "status": "possible partial capture",
-   "since": "2026-12-19",
-   "note": "page text shrank from 1696 to 449 words; held for re-check tomorrow before any case is flagged"
+   "status": "changed",
+   "snapshot": "us-1bc44268-2026-12-21",
+   "headline": "Community engagement requirement clarified as effective January 1, 2027 under new law"
   }
  ],
- "changes_today": 1,
- "total_live_changes": 38,
+ "changes_today": 2,
+ "total_live_changes": 40,
  "method": "Tavily Extract (advanced)"
 }
